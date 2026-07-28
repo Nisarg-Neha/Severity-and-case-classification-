@@ -1,1 +1,6 @@
 # Severity-and-case-classification-
+If this case is the one involving skin rash, shortness of breath (SOB), tachycardia, and swelling after administration of an injection, then you can describe it as follows:
+Severity
+The ADR is moderate to severe because the patient developed systemic hypersensitivity symptoms, including skin manifestations, respiratory difficulty, tachycardia, and swelling. These symptoms required immediate medical intervention, discontinuation of the suspected drug, and administration of emergency treatment. Although the reaction was serious enough to require prompt management, the patient recovered without any permanent disability.
+Case Classification
+This case can be classified as a Type B (Bizarre) Adverse Drug Reaction, as it represents an unpredictable hypersensitivity (allergic) reaction that is not related to the normal pharmacological action of the drug. Such reactions are dose-independent and occur only in susceptible individuals. Depending on causality assessment, it is generally classified as Probable/Likely if there is a reasonable temporal relationship between drug administration and symptom onset, improvement after drug withdrawal (dechallenge), and no more likely alternative explanation.
